@@ -1,0 +1,265 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:42.11,0:01:43.49,Default,,0,0,0,,The Basilisk's down!
+Dialogue: 0,0:01:43.57,0:01:45.74,Default,,0,0,0,,What's he got equipped?!\NThis wasn't in the brief!
+Dialogue: 0,0:01:45.82,0:01:47.24,Default,,0,0,0,,The fixer fed us false info!
+Dialogue: 0,0:01:47.32,0:01:49.74,Default,,0,0,0,,-We're done for…\N-Call for back-up!
+Dialogue: 0,0:01:49.82,0:01:50.99,Default,,0,0,0,,He's running!
+Dialogue: 0,0:01:51.07,0:01:52.74,Default,,0,0,0,,He's headed for Night City.
+Dialogue: 0,0:01:52.83,0:01:56.08,Default,,0,0,0,,Don't let Arasaka\Ntake back the cyberskeleton!
+Dialogue: 0,0:01:57.96,0:01:59.46,Default,,0,0,0,,So? Where we headed?
+Dialogue: 0,0:01:59.54,0:02:00.50,Default,,0,0,0,,Arasaka!
+Dialogue: 0,0:02:00.58,0:02:02.58,Default,,0,0,0,,Arasaka… City Center?!
+Dialogue: 0,0:02:02.67,0:02:03.50,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:03.59,0:02:05.13,Default,,0,0,0,,Why Arasaka?!
+Dialogue: 0,0:02:05.21,0:02:06.92,Default,,0,0,0,,We're saving Lucy!
+Dialogue: 0,0:02:07.01,0:02:09.22,Default,,0,0,0,,Why's she with Arasaka?!
+Dialogue: 0,0:02:09.30,0:02:13.81,Default,,0,0,0,,Faraday said she's part\Nof his deal with them…
+Dialogue: 0,0:02:15.22,0:02:17.14,Default,,0,0,0,,I gotta close my eyes a bit…
+Dialogue: 0,0:02:17.23,0:02:21.73,Default,,0,0,0,,Again?! Shit, the meds\Nare wearing off faster…
+Dialogue: 0,0:02:23.02,0:02:25.23,Default,,0,0,0,,We've got some Militech company.
+Dialogue: 0,0:02:25.32,0:02:27.91,Default,,0,0,0,,Shake them off! David's benched for five.
+Dialogue: 0,0:02:27.99,0:02:28.95,Default,,0,0,0,,What?!
+Dialogue: 0,0:02:29.03,0:02:30.24,Default,,0,0,0,,-Now?!\N-Yeah.
+Dialogue: 0,0:02:30.32,0:02:34.37,Default,,0,0,0,,Fine. Five minutes? I'll buy him a nap.
+Dialogue: 0,0:02:38.45,0:02:39.91,Default,,0,0,0,,Take the front!
+Dialogue: 0,0:02:40.00,0:02:43.00,Default,,0,0,0,,Alrighty, let's get this show on the road!
+Dialogue: 0,0:03:02.48,0:03:04.11,Default,,0,0,0,,Way to go, old man!
+Dialogue: 0,0:03:07.28,0:03:08.45,Default,,0,0,0,,Nice going!
+Dialogue: 0,0:03:09.69,0:03:12.19,Default,,0,0,0,,Shit, another swarm ahead!
+Dialogue: 0,0:03:12.28,0:03:13.53,Default,,0,0,0,,Arasaka's up next!
+Dialogue: 0,0:03:13.62,0:03:16.33,Default,,0,0,0,,Okie-dokie! Barrel on through!
+Dialogue: 0,0:03:16.41,0:03:19.29,Default,,0,0,0,,Not against that number.\NWe're getting off.
+Dialogue: 0,0:03:19.37,0:03:21.21,Default,,0,0,0,,What?! Come on!
+Dialogue: 0,0:03:21.29,0:03:23.71,Default,,0,0,0,,Militech's forces are nearly gone.
+Dialogue: 0,0:03:24.29,0:03:28.50,Default,,0,0,0,,The target's entered Night City\Nand our recovery team's on him.
+Dialogue: 0,0:03:28.59,0:03:31.18,Default,,0,0,0,,This is going to be hell to cover up…
+Dialogue: 0,0:03:31.26,0:03:35.72,Default,,0,0,0,,This is what we get\Nfor putting all our chips on a fixer…
+Dialogue: 0,0:03:35.80,0:03:41.43,Default,,0,0,0,,According to path calculations, there's\Na 74% chance that he's headed here.
+Dialogue: 0,0:03:41.52,0:03:43.61,Default,,0,0,0,,Here? Why?
+Dialogue: 0,0:03:43.69,0:03:48.53,Default,,0,0,0,,Can't say. He shouldn't even\Nknow that we're involved.
+Dialogue: 0,0:03:48.61,0:03:51.32,Default,,0,0,0,,Damn. Get in contact\Nwith internal security.
+Dialogue: 0,0:03:51.40,0:03:54.70,Default,,0,0,0,,Ma'am? The higher ups will be alerted.
+Dialogue: 0,0:03:54.78,0:03:57.87,Default,,0,0,0,,Better to stir up a storm\Nand hide in the dust.
+Dialogue: 0,0:03:57.95,0:04:01.62,Default,,0,0,0,,Damn it, Faraday…\NNothing is going according to plan.
+Dialogue: 0,0:04:01.70,0:04:08.12,Default,,0,0,0,,Imagine me, a lowly street fixer, meeting\Nwith Arasaka intel inside their own tower.
+Dialogue: 0,0:04:08.75,0:04:11.88,Default,,0,0,0,,It's quite the breakthrough,\Nwouldn't you say?
+Dialogue: 0,0:04:13.34,0:04:17.51,Default,,0,0,0,,All who live in this city\Nshould aspire to climb high.
+Dialogue: 0,0:04:17.60,0:04:20.48,Default,,0,0,0,,This is but a stepping stone on my way up.
+Dialogue: 0,0:05:14.82,0:05:17.32,Default,,0,0,0,,What am I doing…
+Dialogue: 0,0:06:01.62,0:06:02.62,Default,,0,0,0,,End of the line!
+Dialogue: 0,0:06:02.70,0:06:04.29,Default,,0,0,0,,Wakey, wakey David!
+Dialogue: 0,0:06:04.87,0:06:06.83,Default,,0,0,0,,Don't ask where these come from.
+Dialogue: 0,0:06:06.91,0:06:10.54,Default,,0,0,0,,Nine times the dosage\Nof those military-issued meds.
+Dialogue: 0,0:06:10.63,0:06:17.43,Default,,0,0,0,,It'll force you to stay sane,\Nbut the side effects'll stack.
+Dialogue: 0,0:06:17.51,0:06:22.81,Default,,0,0,0,,By the time ya hit the last vial…
+Dialogue: 0,0:06:23.72,0:06:25.89,Default,,0,0,0,,{\i1}Whatever's left of ya, Davey…{\i0}
+Dialogue: 0,0:06:27.39,0:06:31.48,Default,,0,0,0,,{\i1}You'll slingshot the other way,{\i0}\N{\i1}straight over the edge.{\i0}
+Dialogue: 0,0:06:50.54,0:06:51.67,Default,,0,0,0,,Woo-hoo!
+Dialogue: 0,0:06:57.67,0:07:00.80,Default,,0,0,0,,Damn. They just keep coming!
+Dialogue: 0,0:07:15.94,0:07:17.82,Default,,0,0,0,,Oh shit!
+Dialogue: 0,0:07:35.46,0:07:37.38,Default,,0,0,0,,{\i1}I want you to work hard, rise up,{\i0}
+Dialogue: 0,0:07:37.46,0:07:41.63,Default,,0,0,0,,and get to the top floor of Arasaka Tower!
+Dialogue: 0,0:07:42.22,0:07:44.64,Default,,0,0,0,,I know you got it in you, Dee.
+Dialogue: 0,0:07:49.60,0:07:50.81,Default,,0,0,0,,Mom!
+Dialogue: 0,0:07:51.35,0:07:57.73,Default,,0,0,0,,Thanks, mom. I'll do it.\NTo the top floor of Arasaka Tower…
+Dialogue: 0,0:07:59.40,0:08:00.82,Default,,0,0,0,,Okay.
+Dialogue: 0,0:08:00.90,0:08:03.28,Default,,0,0,0,,Let's go. All the way to the top.
+Dialogue: 0,0:08:03.86,0:08:06.91,Default,,0,0,0,,I got special meds from Doc.
+Dialogue: 0,0:08:06.99,0:08:10.83,Default,,0,0,0,,If I look like I'm losing it,\NI need you to shoot me up…
+Dialogue: 0,0:08:10.91,0:08:13.54,Default,,0,0,0,,So I can keep it together.
+Dialogue: 0,0:08:15.63,0:08:18.72,Default,,0,0,0,,I don't think the meds'll\Nwork on him anymore.
+Dialogue: 0,0:08:18.79,0:08:20.63,Default,,0,0,0,,Seriously? What do we do?
+Dialogue: 0,0:08:20.71,0:08:23.80,Default,,0,0,0,,We're going to 'Saka!\NThere's no other option.
+Dialogue: 0,0:08:24.59,0:08:26.43,Default,,0,0,0,,But with David like that?
+Dialogue: 0,0:08:26.51,0:08:27.93,Default,,0,0,0,,We need Lucy!
+Dialogue: 0,0:08:28.01,0:08:29.43,Default,,0,0,0,,What?
+Dialogue: 0,0:08:29.51,0:08:33.81,Default,,0,0,0,,She's… the only one\Nthat might be able to bring him back.
+Dialogue: 0,0:08:34.48,0:08:37.07,Default,,0,0,0,,I can't think of anyone else that could!
+Dialogue: 0,0:08:42.40,0:08:44.95,Default,,0,0,0,,I'm not doing any more jobs for you.
+Dialogue: 0,0:08:45.03,0:08:46.07,Default,,0,0,0,,I see…
+Dialogue: 0,0:08:46.91,0:08:48.58,Default,,0,0,0,,I understand.
+Dialogue: 0,0:08:50.66,0:08:57.08,Default,,0,0,0,,My contract stipulates that I get rid of\Nanyone who knows about the cyberskeleton.
+Dialogue: 0,0:08:57.17,0:09:00.97,Default,,0,0,0,,No exceptions… Not even for you.
+Dialogue: 0,0:09:02.96,0:09:04.71,Default,,0,0,0,,Go! After her!
+Dialogue: 0,0:09:05.51,0:09:08.72,Default,,0,0,0,,We're getting closer to\Nthe Tower! What's our plan?
+Dialogue: 0,0:09:08.80,0:09:10.97,Default,,0,0,0,,When do we ever have a plan?!
+Dialogue: 0,0:09:12.31,0:09:14.10,Default,,0,0,0,,David! Do that thing again!
+Dialogue: 0,0:09:16.19,0:09:17.94,Default,,0,0,0,,Woo-hoo!
+Dialogue: 0,0:09:19.23,0:09:22.61,Default,,0,0,0,,Die! Have some of this!
+Dialogue: 0,0:09:27.74,0:09:31.58,Default,,0,0,0,,Persistent bastards!\NCut us a break already!
+Dialogue: 0,0:09:36.83,0:09:37.66,Default,,0,0,0,,We lose them?
+Dialogue: 0,0:09:37.75,0:09:39.46,Default,,0,0,0,,Most of 'em!
+Dialogue: 0,0:09:40.29,0:09:42.21,Default,,0,0,0,,MaxTac!
+Dialogue: 0,0:09:44.59,0:09:46.09,Default,,0,0,0,,They sent three AVs?!
+Dialogue: 0,0:09:46.17,0:09:48.80,Default,,0,0,0,,They flagged him as a cyberpsycho already?
+Dialogue: 0,0:09:48.88,0:09:53.47,Default,,0,0,0,,We're all fucked\Nif David doesn't get his shit together!
+Dialogue: 0,0:09:53.56,0:09:55.40,Default,,0,0,0,,You don't say!
+Dialogue: 0,0:09:55.47,0:10:01.73,Default,,0,0,0,,MaxTac was dispatched to dispose of him\Nas a cyberpsychosis case.
+Dialogue: 0,0:10:01.81,0:10:03.31,Default,,0,0,0,,What a nightmare…
+Dialogue: 0,0:10:03.40,0:10:06.40,Default,,0,0,0,,This has grown far beyond\Nour original means.
+Dialogue: 0,0:10:06.49,0:10:11.33,Default,,0,0,0,,The boy. We need to stop him\Nbefore he makes matters worse.
+Dialogue: 0,0:10:11.41,0:10:13.91,Default,,0,0,0,,It's impossible. No one can stop him.
+Dialogue: 0,0:10:13.99,0:10:16.74,Default,,0,0,0,,We must wait\Nfor the implant to wear him down.
+Dialogue: 0,0:10:17.33,0:10:19.42,Default,,0,0,0,,There is one person who can.
+Dialogue: 0,0:10:19.50,0:10:20.63,Default,,0,0,0,,Who?
+Dialogue: 0,0:10:20.71,0:10:22.38,Default,,0,0,0,,Adam Smasher.
+Dialogue: 0,0:10:22.46,0:10:24.42,Default,,0,0,0,,Y-You're joking.
+Dialogue: 0,0:10:24.50,0:10:27.92,Default,,0,0,0,,No, though I'd rather not\Nhave had it come to this.
+Dialogue: 0,0:10:28.01,0:10:30.72,Default,,0,0,0,,But even if you summon him now…
+Dialogue: 0,0:10:30.80,0:10:32.34,Default,,0,0,0,,That's not a problem.
+Dialogue: 0,0:10:32.85,0:10:34.52,Default,,0,0,0,,He's already here.
+Dialogue: 0,0:10:35.31,0:10:40.61,Default,,0,0,0,,The cyberskeleton\Nwas originally designed for him.
+Dialogue: 0,0:10:40.69,0:10:43.53,Default,,0,0,0,,It's poetic that he should be\Nthe one to end it.
+Dialogue: 0,0:10:43.61,0:10:46.82,Default,,0,0,0,,Drop out. Get gone.
+Dialogue: 0,0:10:46.90,0:10:48.86,Default,,0,0,0,,{\i1}Afraid of getting caught?{\i0}
+Dialogue: 0,0:10:48.94,0:10:50.82,Default,,0,0,0,,{\i1}'Cause I sure ain't.{\i0}
+Dialogue: 0,0:10:56.66,0:10:59.83,Default,,0,0,0,,Fuck you, MaxTac! Come and get us!
+Dialogue: 0,0:11:02.92,0:11:05.30,Default,,0,0,0,,What the hell? Hey! Shit!
+Dialogue: 0,0:11:05.38,0:11:07.30,Default,,0,0,0,,You're just gonna leave us here?!
+Dialogue: 0,0:11:07.38,0:11:09.55,Default,,0,0,0,,Mom!
+Dialogue: 0,0:11:19.18,0:11:20.60,Default,,0,0,0,,Is he even human?
+Dialogue: 0,0:11:20.68,0:11:21.93,Default,,0,0,0,,Keep shooting!
+Dialogue: 0,0:11:22.02,0:11:24.40,Default,,0,0,0,,Hold fire! New orders from Arasaka.
+Dialogue: 0,0:11:24.48,0:11:26.19,Default,,0,0,0,,Code A.S. We're retreating.
+Dialogue: 0,0:11:26.27,0:11:27.11,Default,,0,0,0,,What?
+Dialogue: 0,0:11:31.28,0:11:33.87,Default,,0,0,0,,Rebecca… How many vials are left?
+Dialogue: 0,0:11:33.95,0:11:35.41,Default,,0,0,0,,Just one more.
+Dialogue: 0,0:11:36.70,0:11:38.62,Default,,0,0,0,,Finally at the end of the rope…
+Dialogue: 0,0:11:40.91,0:11:41.83,Default,,0,0,0,,Kiwi?!
+Dialogue: 0,0:11:41.91,0:11:44.87,Default,,0,0,0,,Huh?! Two-timing bitch!\NI'll fucking kill you!
+Dialogue: 0,0:12:37.14,0:12:40.81,Default,,0,0,0,,{\i1}…Faraday's turn to be betrayed now.{\i0}
+Dialogue: 0,0:12:51.90,0:12:53.82,Default,,0,0,0,,Kiwi has been disposed of.
+Dialogue: 0,0:12:53.90,0:12:55.57,Default,,0,0,0,,Nasty business…
+Dialogue: 0,0:13:04.62,0:13:05.45,Default,,0,0,0,,Hey!
+Dialogue: 0,0:13:10.54,0:13:12.04,Default,,0,0,0,,It can't be… David?!
+Dialogue: 0,0:13:21.72,0:13:23.64,Default,,0,0,0,,Don't stop till we reach the loading dock!
+Dialogue: 0,0:13:24.23,0:13:28.28,Default,,0,0,0,,Faraday will soon be\Narriving with the runner.
+Dialogue: 0,0:13:28.35,0:13:31.60,Default,,0,0,0,,As I thought,\NMartinez must be after our fixer, not us.
+Dialogue: 0,0:13:31.69,0:13:33.73,Default,,0,0,0,,I'll order the AV to turn around.
+Dialogue: 0,0:13:33.82,0:13:38.99,Default,,0,0,0,,No, keep them on course for the dock.\NYou'll meet them there.
+Dialogue: 0,0:13:39.49,0:13:41.41,Default,,0,0,0,,{\i1}I'll{\i0} meet them?
+Dialogue: 0,0:13:41.99,0:13:47.29,Default,,0,0,0,,Someone's going to have to\Ntake the fall for all this mess,
+Dialogue: 0,0:13:47.37,0:13:49.91,Default,,0,0,0,,and that person is not me.
+Dialogue: 0,0:13:50.00,0:13:51.17,Default,,0,0,0,,Do you understand?
+Dialogue: 0,0:13:51.79,0:13:57.21,Default,,0,0,0,,Make sure that mangy fixer\Nnever makes it past the loading dock.
+Dialogue: 0,0:14:00.30,0:14:05.93,Default,,0,0,0,,You're up against the cyberskeleton.\NThink you might have some fun, Smasher?
+Dialogue: 0,0:14:06.02,0:14:11.32,Default,,0,0,0,,It's a child's toy\Nreliant on antigrav training wheels…
+Dialogue: 0,0:14:11.40,0:14:13.32,Default,,0,0,0,,Not even worth my time.
+Dialogue: 0,0:14:19.03,0:14:20.07,Default,,0,0,0,,Kill him!
+Dialogue: 0,0:14:20.16,0:14:21.58,Default,,0,0,0,,Fire!
+Dialogue: 0,0:14:21.66,0:14:22.95,Default,,0,0,0,,Where is he?!
+Dialogue: 0,0:14:23.03,0:14:24.32,Default,,0,0,0,,No one's there!
+Dialogue: 0,0:14:28.41,0:14:29.41,Default,,0,0,0,,{\i1}Mom…{\i0}
+Dialogue: 0,0:14:30.37,0:14:33.79,Default,,0,0,0,,Look, I'm at the top of Arasaka Tower.
+Dialogue: 0,0:14:35.63,0:14:39.80,Default,,0,0,0,,Well, this is the last one, Doc…
+Dialogue: 0,0:14:39.88,0:14:46.51,Default,,0,0,0,,Once you've gone off the edge,\Nthere's no coming back.
+Dialogue: 0,0:14:47.02,0:14:49.56,Default,,0,0,0,,Doesn't matter how special you are.
+Dialogue: 0,0:14:49.64,0:14:51.89,Default,,0,0,0,,But that's why I gotta go.
+Dialogue: 0,0:14:51.98,0:14:55.69,Default,,0,0,0,,'Cause I've got nothing left now.
+Dialogue: 0,0:15:01.45,0:15:05.50,Default,,0,0,0,,Seems to me like someone\Ndidn't follow the plan, Faraday.
+Dialogue: 0,0:15:05.58,0:15:10.50,Default,,0,0,0,,I brought the girl alive. I believe\Nour agreed price was one million?
+Dialogue: 0,0:15:10.58,0:15:13.71,Default,,0,0,0,,We don't deal with dogs\Nthat run off-leash.
+Dialogue: 0,0:15:13.79,0:15:17.75,Default,,0,0,0,,Do you know what happens to\Nthe ones that leave their cages?
+Dialogue: 0,0:15:17.84,0:15:22.76,Default,,0,0,0,,Is that a threat? Don't you need\Nthe data inside this cranium?
+Dialogue: 0,0:15:22.84,0:15:27.51,Default,,0,0,0,,I can't allow you to take\Na single step further in this building.
+Dialogue: 0,0:15:27.60,0:15:30.02,Default,,0,0,0,,I would say that's very unwise.
+Dialogue: 0,0:15:30.10,0:15:36.02,Default,,0,0,0,,With all the information I have,\Nit'd be a loss not to keep me on payroll.
+Dialogue: 0,0:15:36.11,0:15:40.74,Default,,0,0,0,,Leave the girl and get out.\NWe'll send the payment as agreed.
+Dialogue: 0,0:15:40.82,0:15:47.08,Default,,0,0,0,,We have no further use for you if you\Ncan't give us data on the cyberskeleton…
+Dialogue: 0,0:15:54.71,0:15:56.13,Default,,0,0,0,,Lucy…
+Dialogue: 0,0:15:56.21,0:15:57.92,Default,,0,0,0,,David…
+Dialogue: 0,0:16:21.11,0:16:22.32,Default,,0,0,0,,See that?
+Dialogue: 0,0:16:22.40,0:16:25.11,Default,,0,0,0,,I even delivered the cyberskeleton…
+Dialogue: 0,0:16:31.50,0:16:34.84,Default,,0,0,0,,You aren't gonna die that easily.
+Dialogue: 0,0:16:37.17,0:16:38.92,Default,,0,0,0,,Adam Smasher?!
+Dialogue: 0,0:16:39.00,0:16:40.50,Default,,0,0,0,,Kill him!
+Dialogue: 0,0:16:40.59,0:16:42.09,Default,,0,0,0,,Who the fuck are you?
+Dialogue: 0,0:16:42.17,0:16:44.92,Default,,0,0,0,,You're a merc! Do your fucking job!
+Dialogue: 0,0:16:45.01,0:16:47.93,Default,,0,0,0,,My business is with the kid.
+Dialogue: 0,0:16:48.01,0:16:49.97,Default,,0,0,0,,Adam Smasher?
+Dialogue: 0,0:16:50.06,0:16:54.73,Default,,0,0,0,,So you're Adam Smasher?\NBoogeyman of legend?
+Dialogue: 0,0:16:55.31,0:17:00.44,Default,,0,0,0,,You're packing some heavy artillery\Nfor your size there, cyberpunk.
+Dialogue: 0,0:17:00.52,0:17:03.48,Default,,0,0,0,,Impressive that you're still able to talk.
+Dialogue: 0,0:17:03.57,0:17:08.20,Default,,0,0,0,,Likewise, choom.\NHeard you went no organic, full cyborg.
+Dialogue: 0,0:17:08.28,0:17:10.24,Default,,0,0,0,,You still got a brain in there?
+Dialogue: 0,0:17:10.33,0:17:12.21,Default,,0,0,0,,You could say I'm special.
+Dialogue: 0,0:17:12.29,0:17:14.63,Default,,0,0,0,,Well so the fuck am I!
+Dialogue: 0,0:17:14.71,0:17:16.50,Default,,0,0,0,,That a joke?
+Dialogue: 0,0:17:18.67,0:17:20.13,Default,,0,0,0,,Trauma Team!
+Dialogue: 0,0:17:22.88,0:17:24.38,Default,,0,0,0,,Thank god…
+Dialogue: 0,0:17:27.34,0:17:30.51,Default,,0,0,0,,Can you afford to be distracted?
+Dialogue: 0,0:18:01.84,0:18:05.05,Default,,0,0,0,,David! David, can you hear me?
+Dialogue: 0,0:18:05.13,0:18:06.76,Default,,0,0,0,,It's me, Lucy!
+Dialogue: 0,0:18:07.34,0:18:11.26,Default,,0,0,0,,David, come back to me! Come back…
+Dialogue: 0,0:18:24.23,0:18:25.77,Default,,0,0,0,,Lucy…
+Dialogue: 0,0:18:27.03,0:18:28.78,Default,,0,0,0,,David…
+Dialogue: 0,0:18:29.74,0:18:31.49,Default,,0,0,0,,You installed it.
+Dialogue: 0,0:18:32.91,0:18:36.04,Default,,0,0,0,,I knew you would…
+Dialogue: 0,0:18:36.62,0:18:39.50,Default,,0,0,0,,And I knew you would die if you did.
+Dialogue: 0,0:18:39.58,0:18:44.92,Default,,0,0,0,,I didn't want any of this.\NDidn't want you to die…
+Dialogue: 0,0:18:45.50,0:18:51.30,Default,,0,0,0,,This is the only way I could\Nprotect you from this city.
+Dialogue: 0,0:18:51.39,0:18:54.35,Default,,0,0,0,,I couldn't save mom or Maine,
+Dialogue: 0,0:18:54.43,0:18:57.18,Default,,0,0,0,,but I wanted to save you.
+Dialogue: 0,0:18:59.77,0:19:06.69,Default,,0,0,0,,But you never had to save me.\NAll I ever wanted was for you to live.
+Dialogue: 0,0:19:06.78,0:19:11.41,Default,,0,0,0,,I don't matter.\NI don't have anything left.
+Dialogue: 0,0:19:11.49,0:19:17.12,Default,,0,0,0,,You have a dream.\NI need you to see it through for me.
+Dialogue: 0,0:19:17.20,0:19:21.45,Default,,0,0,0,,That's my dream.\NEverything else doesn't matter.
+Dialogue: 0,0:19:45.65,0:19:48.74,Default,,0,0,0,,When do you think\Nthose Ara-suckers will give up?
+Dialogue: 0,0:19:48.82,0:19:52.53,Default,,0,0,0,,NCPD's out there with them.\NIt's not gonna be for a while.
+Dialogue: 0,0:19:52.61,0:19:54.78,Default,,0,0,0,,Man, I'm almost out of ammo…
+Dialogue: 0,0:20:00.29,0:20:01.46,Default,,0,0,0,,We made it.
+Dialogue: 0,0:20:01.54,0:20:04.29,Default,,0,0,0,,Took long enough, gonkbrain.
+Dialogue: 0,0:20:05.79,0:20:07.21,Default,,0,0,0,,Shut the fuck up!
+Dialogue: 0,0:20:07.29,0:20:10.34,Default,,0,0,0,,Falco. Got a favor to ask you.
+Dialogue: 0,0:20:10.42,0:20:12.30,Default,,0,0,0,,Alright, time to retreat!
+Dialogue: 0,0:20:13.38,0:20:14.97,Default,,0,0,0,,Glad you're back safe.
+Dialogue: 0,0:20:16.30,0:20:18.34,Default,,0,0,0,,For David's sake, I mean.
+Dialogue: 0,0:20:21.56,0:20:23.65,Default,,0,0,0,,We're having a moment--
+Dialogue: 0,0:20:39.08,0:20:40.50,Default,,0,0,0,,Rebecca!
+Dialogue: 0,0:20:43.33,0:20:44.46,Default,,0,0,0,,Damn you…
+Dialogue: 0,0:20:52.51,0:20:54.80,Default,,0,0,0,,You have a Sandevistan?!
+Dialogue: 0,0:20:54.88,0:20:56.92,Default,,0,0,0,,It's a rudimentary implant.
+Dialogue: 0,0:20:57.01,0:20:59.30,Default,,0,0,0,,I'm the one you're after!
+Dialogue: 0,0:20:59.39,0:21:03.60,Default,,0,0,0,,All the same meat to me.\NI'll slaughter each and every one of you.
+Dialogue: 0,0:21:03.68,0:21:06.22,Default,,0,0,0,,Not if I kill you first!
+Dialogue: 0,0:21:09.90,0:21:12.15,Default,,0,0,0,,Out of meds?
+Dialogue: 0,0:21:14.40,0:21:17.19,Default,,0,0,0,,Right on schedule, I'd say.
+Dialogue: 0,0:21:17.28,0:21:18.32,Default,,0,0,0,,David!
+Dialogue: 0,0:21:26.71,0:21:27.79,Default,,0,0,0,,What?!
+Dialogue: 0,0:21:30.59,0:21:34.39,Default,,0,0,0,,Falco… David's still back there…
+Dialogue: 0,0:21:34.46,0:21:35.50,Default,,0,0,0,,Falco!
+Dialogue: 0,0:21:35.59,0:21:39.14,Default,,0,0,0,,None leave the slaughterhouse alive.
+Dialogue: 0,0:21:40.22,0:21:42.14,Default,,0,0,0,,Distracted much?
+Dialogue: 0,0:21:42.22,0:21:43.89,Default,,0,0,0,,You…
+Dialogue: 0,0:21:43.97,0:21:49.02,Default,,0,0,0,,Who are {\i1}you{\i0}… to challenge {\i1}me{\i0}…
+Dialogue: 0,0:21:49.60,0:21:53.77,Default,,0,0,0,,When you can't even stand\Nwithout your antigrav crutches?
+Dialogue: 0,0:21:54.61,0:21:57.78,Default,,0,0,0,,Think you're special\N'cause you're scrappy?
+Dialogue: 0,0:21:59.99,0:22:02.37,Default,,0,0,0,,Don't make me laugh!
+Dialogue: 0,0:22:06.00,0:22:08.00,Default,,0,0,0,,Falco! Turn back…
+Dialogue: 0,0:22:08.08,0:22:08.91,Default,,0,0,0,,No.
+Dialogue: 0,0:22:09.62,0:22:11.54,Default,,0,0,0,,David asked me.
+Dialogue: 0,0:22:12.13,0:22:15.30,Default,,0,0,0,,If I go back now…\Nhe'd have died for nothing.
+Dialogue: 0,0:22:15.38,0:22:18.30,Default,,0,0,0,,I've got the commission money.
+Dialogue: 0,0:22:18.38,0:22:21.05,Default,,0,0,0,,He wants it split between us.
+Dialogue: 0,0:22:22.05,0:22:24.05,Default,,0,0,0,,He also told me to tell ya…
+Dialogue: 0,0:22:25.43,0:22:29.06,Default,,0,0,0,,{\i1}Sorry. Wish we could go{\i0}\N{\i1}to the moon together.{\i0}
+Dialogue: 0,0:23:11.06,0:23:13.73,Default,,0,0,0,,I had fun after all.
+Dialogue: 0,0:23:14.31,0:23:18.73,Default,,0,0,0,,You know, you could prove\Nan interesting construct.
+Dialogue: 0,0:23:19.40,0:23:23.36,Default,,0,0,0,,Like I… give a shit…
+Dialogue: 0,0:23:24.32,0:23:27.41,Default,,0,0,0,,Alright. Well then.
+Dialogue: 0,0:23:56.73,0:24:00.03,Default,,0,0,0,,{\i1}Welcome to the tour of the moon!{\i0}
+Dialogue: 0,0:24:00.11,0:24:05.37,Default,,0,0,0,,{\i1}Experience lunar gravity{\i0}\N{\i1}like nothing you've seen on a BD…{\i0}
+Dialogue: 0,0:24:26.39,0:24:28.64,Default,,0,0,0,,Whoa! Check this!
+Dialogue: 0,0:24:29.22,0:24:31.39,Default,,0,0,0,,I can feel the fucking sun!
